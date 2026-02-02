@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peehu's Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: linear-gradient(to bottom right,
+                    #3a1666,
+                    #21134b,
+                    #080f21);
+            color: white;
+            font-family: "Poppins", sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 100px;
+            background: linear-gradient(to right,
+                    #9c97f1,
+                    #5b5fdc,
+                    #2a124f);
+        }
+
+        main hr {
+            border: 0;
+            background: #9c97f1;
+            height: 1.5px;
+            margin: 40px 70px;
+        }
+
+        .left {
+            font-size: 1.5rem;
+        }
+
+        .right {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .right li {
+            list-style: none;
+            margin: 0 25px;
+        }
+
+        .right a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .right a:hover {
+            color: rgb(0, 0, 0);
+        }
+
+        .firstSection {
+            display: flex;
+            justify-content: space-around;
+            margin: 90px 0;
+            align-items: center;
+        }
+
+        .firstSection>div {
+            width: 30%;
+        }
+
+        .leftSection {
+            font-size: 2.5rem;
+        }
+
+        .rightSection img {
+            width: 80%;
+        }
+
+        .purple {
+            color: #a5b4ff;
+        }
+
+        #element {
+            color: #a5b4ff;
+        }
+
+        .secondSection {
+            max-width: 80vw;
+            margin: auto;
+            height: 60vh;
+        }
+
+        .secondSection h1 {
+            font-size: 1.7rem;
+        }
+
+        .text-gray {
+            color: gray;
+        }
+
+        .box {
+            background-color: white;
+            width: 80vw;
+            height: 1px;
+            margin: 55px 0;
+            display: flex;
+        }
+
+        .vertical {
+            height: 55px;
+            width: 1px;
+            background-color: white;
+            margin: 0 290px 0 300px;
+        }
+
+        .image-top {
+            width: 50px;
+            position: relative;
+            top: -50px;
+            left: -17px;
+        }
+
+        .image-top1 {
+            width: 52px;
+            position: relative;
+            top: -53px;
+            left: -17px;
+        }
+
+        .vertical-desc {
+            width: 300px;
+            font-size: 10px;
+            color: gray;
+        }
+
+        .vertical-date {
+            width: 300px;
+            font-size: 14px;
+        }
+
+        .vertical-title {
+            position: relative;
+            top: 2px;
+            width: 200px;
+            font-size: 1.5rem;
+        }
+
+        .thirdSection {
+            max-width: 80vw;
+            margin: auto;
+            height: 60vh;
+        }
+
+        .thirdSection h1 {
+            font-size: 1.7rem;
+        }
+
+        .education-cards {
+            display: flex;
+            gap: 30px;
+        }
+
+        .edu-card {
+            flex: 1;
+            background: #101032;
+            padding: 25px;
+            margin: 50px 0px;
+            border-radius: 12px;
+        }
+
+        .edu-card h3 {
+            font-size: 25x;
+            margin-bottom: 10px;
+        }
+
+        .edu-card .school {
+            font-size: 15px;
+            opacity: 0.9;
+        }
+
+        .edu-card .year {
+            font-size: 13px;
+            opacity: 0.6;
+            margin-bottom: 10px;
+        }
+
+        .edu-card .desc {
+            font-size: 14px;
+            line-height: 1.5;
+            opacity: 0.85;
+        }
+
+        .edu-card:hover {
+            transform: translateY(-6.5px);
+            transition: 0.3s;
+        }
+
+        #hr {
+            border: 0;
+            background: #9c97f1;
+            height: 1.9px;
+            margin: 40px 70px;
+        }
+
+        .fourthSection {
+            max-width: 80vw;
+            margin: auto;
+            height: 60vh;
+        }
+
+        .fourthSection h1 {
+            font-size: 1.7rem;
+        }
+
+        .project {
+            margin: 100px 0;
+            font-size: 140px;
+            font-weight: 800;
+            -webkit-text-stroke: 3px #9eabe8;
+            color: transparent;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+
+        .skills {
+            max-width: 900px;
+            margin: 120px auto;
+            padding: 0 20px;
+            color: #ffffff;
+        }
+
+        .section-tag {
+            display: block;
+            font-size: 14px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: rgba(179, 173, 255, 0.7);
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: 42px;
+            margin-bottom: 50px;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .skill-group h3 {
+            font-size: 22px;
+            color: #b3adff;
+            margin-bottom: 10px;
+        }
+
+        .skill-group p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .skill-divider {
+            height: 1px;
+            background: linear-gradient(to right,
+                    transparent,
+                    rgba(179, 173, 255, 0.3),
+                    transparent);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .contact {
+            max-width: 1100px;
+            margin: 140px auto;
+            padding: 0 20px;
+        }
+
+        .contact-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 40px;
+
+            padding: 50px 60px;
+            border-radius: 28px;
+
+            background: linear-gradient(135deg,
+                    rgba(179, 173, 255, 0.15),
+                    rgba(91, 95, 220, 0.15));
+
+            backdrop-filter: blur(8px);
+        }
+
+        .contact-text h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .contact-text p {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 480px;
+        }
+
+        .contact-actions {
+            display: flex;
+            gap: 20px;
+        }
+
+        .contact-btn {
+            padding: 14px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 15px;
+            color: #ffffff;
+            border: 1px solid rgba(179, 173, 255, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .contact-btn.primary {
+            background: #b3adff;
+            color: #0b1226;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-3px);
+        }
+
+
+        .footer {
+            position: relative;
+            padding: 120px 0 60px;
+            background: linear-gradient(135deg,
+                    #b3adff,
+                    #5b5fdc,
+                    #1b2a4e);
+            color: #ffffff;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: "";
+            position: absolute;
+            top: -120px;
+            left: 0;
+            width: 100%;
+            height: 200px;
+
+            background: radial-gradient(120% 100% at 50% 100%,
+                    transparent 60%,
+                    #1b2a4e 61%);
+        }
+
+        .footer-content {
+            position: relative;
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .footer-content h3 {
+            font-size: 28px;
+            color: #b3adff;
+            margin-bottom: 25px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            list-style: none;
+            padding: 0;
+            margin-bottom: 30px;
+        }
+
+        .footer-links li {
+            cursor: pointer;
+            opacity: 0.85;
+        }
+
+        .footer-socials {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            font-size: 20px;
+            margin-bottom: 30px;
+            opacity: 0.8;
+        }
+
+        .footer-copy {
+            font-size: 14px;
+            opacity: 0.6;
+        }
+
+        .footer-curve {
+            display: block;
+            width: 100%;
+            height: 140px;
+            margin-bottom: -2px;
+        }
+
+        .footer-links a:hover {
+            text-decoration: none;
+            color: black;
+        }
+
+        .footer-links a {
+            text-decoration: none;
+            color: #b3adff;
+        }
+
+        /* ================= MOBILE RESPONSIVE ================= */
+        @media (max-width: 768px) {
+
+            /* NAVBAR */
+            nav {
+                flex-direction: column;
+                height: auto;
+                padding: 20px 0;
+                gap: 15px;
+            }
+
+            .right {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .right li {
+                margin: 10px 0;
+            }
+
+            /* HERO SECTION */
+            .firstSection {
+                flex-direction: column;
+                text-align: center;
+                margin: 60px 20px;
+            }
+
+            .firstSection>div {
+                width: 100%;
+            }
+
+            .leftSection {
+                font-size: 2rem;
+            }
+
+            .rightSection img {
+                width: 70%;
+                margin-top: 30px;
+            }
+
+            /* WORK EXPERIENCE (TIMELINE) */
+            .secondSection {
+                height: auto;
+            }
+
+            .box {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .vertical {
+                margin: 40px 0;
+                height: auto;
+                width: auto;
+                background: none;
+            }
+
+            .vertical-desc,
+            .vertical-title,
+            .vertical-date {
+                width: 100%;
+                text-align: left;
+            }
+
+            /* EDUCATION CARDS */
+            .education-cards {
+                flex-direction: column;
+            }
+
+            .edu-card {
+                margin: 20px 0;
+            }
+
+            /* PROJECTS */
+            .project {
+                font-size: 48px;
+                -webkit-text-stroke: 1px #9eabe8;
+            }
+
+            /* SKILLS */
+            .section-title {
+                font-size: 32px;
+            }
+
+            /* CONTACT BAR */
+            .contact-bar {
+                flex-direction: column;
+                text-align: center;
+                padding: 40px 25px;
+            }
+
+            .contact-actions {
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            /* FOOTER */
+            .footer-content {
+                text-align: center;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+        }
+
+        /* ===== MOBILE VERTICAL TIMELINE ===== */
+        @media (max-width: 768px) {
+
+            .secondSection {
+                height: auto;
+            }
+
+            /* remove horizontal line */
+            .box {
+                background: none;
+                flex-direction: column;
+                gap: 40px;
+            }
+
+            /* each work item becomes a vertical card */
+            .vertical {
+                position: relative;
+                margin: 0;
+                padding-left: 30px;
+                width: 100%;
+                height: auto;
+                background: none;
+                border-left: 2px solid #9c97f1;
+            }
+
+            /* timeline dot */
+            .vertical::before {
+                content: "";
+                position: absolute;
+                left: -7px;
+                top: 0;
+                width: 14px;
+                height: 14px;
+                background: #9c97f1;
+                border-radius: 50%;
+            }
+
+            /* fix images */
+            .image-top,
+            .image-top1 {
+                position: static;
+                margin-bottom: 10px;
+            }
+
+            .vertical-title,
+            .vertical-date,
+            .vertical-desc {
+                width: 100%;
+                text-align: left;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Peehu's Portfolio</div>
+            <ul class="right">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#workexp">Work Experience</a></li>
+                <li><a href="#Education">Education</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+
+    </header>
+
+    <main>
+        <section class="firstSection" id="home">
+            <div class="leftSection">
+                Hi I am <span class="purple">Peehu</span>
+                <div>and I am</div>
+                <span id="element"></span>
+            </div>
+            <div class="rightSection">
+                <img src="bg1.png" alt="">
+            </div>
+        </section>
+
+
+        <hr>
+        <section class="secondSection" id="workexp">
+            <span class="text-gray">What I have done so far</span>
+            <h1>Work Experience</h1>
+            <div class="box">
+                <div class="vertical">
+                    <img src="data-analysis.png" alt="" class="image-top">
+                    <div class="vertical-title">
+                        Data Analyst
+                    </div>
+
+                    <div class="vertical-date">(Feb'24-May'24)</div>
+                    <div class="vertical-desc">• Worked with structured user engagement data provided by the team and
+                        assisted senior members in analyzing trends related to views and listener engagement. <br>
+                        • Participated in discussions on improving reach and regaining views by organizing and reviewing
+                        data using basic Excel and manual analysis.</div>
+                </div>
+                <div class="vertical">
+                    <img src="dev.png" alt="" class="image-top1">
+                    <div class="vertical-title">
+                        Web Developer
+                    </div>
+                    <div class="vertical-date">(Sept'24-Jan'25)</div>
+
+                    <div class="vertical-desc">• Designed and developed responsive web layouts using HTML and <br>
+                        • Gained hands-on experience working on real-world web pages, improving
+                        understanding of layout design, typography, and responsive styling
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <hr>
+        <section class="thirdSection" id="Education">
+            <span class="text-gray">My Academic Progress</span>
+            <h1>Education</h1>
+            <div class="education-cards">
+                <div class="edu-card">
+                    <h3>10th Grade</h3>
+                    <p class="school">Sam International School</p>
+                    <p class="year">(2021-2022)</p>
+                    <p class="desc">Completed 10th Grade with 82%.</p>
+                </div>
+
+                <div class="edu-card">
+                    <h3>12th Grade</h3>
+                    <p class="school">Sam International School</p>
+                    <p class="year">(2023-2024)</p>
+                    <p class="desc">Completed 12th Grade with PCM & Computer Science.</p>
+                </div>
+
+                <div class="edu-card">
+                    <h3>B.Tech - CSE</h3>
+                    <p class="school">Institute of Information Technology & Management, New Delhi</p>
+                    <p class="year">(2024-2028)</p>
+                    <p class="desc">
+                        Currently pursuing B.Tech in Computer Science Engineering, focusing on
+                        programming fundamentals and web development.
+                    </p>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <hr id="hr">
+        <section class="fourthSection" id="Projects">
+            <span class="text-gray">What I have built so far</span>
+            <h1>Projects</h1>
+            <div>
+                <marquee behavior="" direction="" class="project">
+                    COMING SOON...... COMING SOON...... COMING SOON......
+                </marquee>
+            </div>
+        </section>
+
+        <hr>
+        <section class="skills" id="skills">
+            <span class="section-tag">What I work with</span>
+            <h2 class="section-title">Skills</h2>
+
+            <div class="skills-list">
+
+                <div class="skill-group">
+                    <h3>Languages</h3>
+                    <p>C++, Python , C JavaScript, HTML, CSS</p>
+                </div>
+
+                <div class="skill-divider"></div>
+
+                <div class="skill-group">
+                    <h3>Database</h3>
+                    <p>SQL , DBMS</p>
+                </div>
+
+                <div class="skill-divider"></div>
+
+                <div class="skill-group">
+                    <h3>Frontend</h3>
+                    <p>Responsive Design, Flexbox, Basic DOM Manipulation</p>
+                </div>
+
+                <div class="skill-divider"></div>
+
+                <div class="skill-group">
+                    <h3>Tools & Learning</h3>
+                    <p>GitHub, VS Code, DSA (Basics), React (Learning)</p>
+                </div>
+
+            </div>
+        </section>
+
+        <hr>
+        <section class="contact" id="contact">
+            <div class="contact-bar reveal">
+                <div class="contact-text">
+                    <h2>Let’s work together</h2>
+                    <p>
+                        I’m open to internships, collaborations, and learning opportunities.
+                        Feel free to reach out.
+                    </p>
+                </div>
+
+                <div class="contact-actions">
+                    <a href="mailto:pihus1412@gmail.com" class="contact-btn primary">
+                        Email Me
+                    </a>
+                    <a href="https://linkedin.com/in/peehu14" target="_blank" class="contact-btn">
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h3>Peehu</h3>
+
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#workexp">Work Experience</a></li>
+                <li><a href="#Education">Education</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="footer-socials">
+                <span><a href=""><img src="facebook.png" alt=""></a></span>
+                <span><a href="https://www.instagram.com/peehuuhh"><img src="insta.png" alt=""></a></span>
+                <span><a href="https://linkedin.com/in/peehu14"><img src="linkedin.png" alt=""></a></span>
+                <span><a href=""><img src="twitter.png" alt=""></a></span>
+            </div>
+
+            <p class="footer-copy">
+                © 2026 Peehu. Built with HTML, CSS & JS.
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web Developer.', 'Aspiring Software Engineer.', 'Engineering Student', 'DSA Learner'],
+            typeSpeed: 50,
+        });
+    </script>
+    <script>
+        const reveals = document.querySelectorAll(".reveal");
+
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                        observer.unobserve(entry.target); // animate once only
+                    }
+                });
+            },
+            {
+                threshold: 0.2,
+            }
+        );
+
+        reveals.forEach((el) => observer.observe(el));
+    </script>
+</body>
+
+</html>
